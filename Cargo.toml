@@ -1,0 +1,12 @@
+[package]
+name = "strave-route-image"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gpx = "0.10.0"
+image = "0.25.6"
+imageproc = "0.25.0"
+opencv = "0.95.1"
+polars = "0.50.0"
+rusttype = "0.9.3"
